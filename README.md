@@ -10,3 +10,6 @@
 
 #### The prediction (on terminal)
 <img width="764" height="48" alt="image" src="https://github.com/user-attachments/assets/dc4d98d8-d7ab-41d7-8d8a-69ac77588434" />
+
+<img width="753" height="46" alt="image" src="https://github.com/user-attachments/assets/be25474e-ad89-4195-b005-ffe4b9952407" />
+
