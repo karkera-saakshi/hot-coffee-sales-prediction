@@ -13,3 +13,5 @@
 
 <img width="753" height="46" alt="image" src="https://github.com/user-attachments/assets/be25474e-ad89-4195-b005-ffe4b9952407" />
 
+#### Plotted Graph
+<img width="606" height="295" alt="image" src="https://github.com/user-attachments/assets/bbd77107-ae88-4130-98fc-9553719f9b1e" />
